@@ -1,0 +1,20 @@
+#mini mundo : escola
+class pessoa: 
+    def __init__(self, nome, idade, cargo):
+        self.nome = nome
+        self.idade = idade
+        self.cargo = cargo 
+
+    def __str__(self):
+        return f"ola meu nome é {self.nome}"
+
+        print(f"ola, meu nome é {self.nome} e tenho {self.idade} anos. e eu sou {self.cargo} da escola")
+p1 = pessoa ("yuri", 18, "estudante") 
+p2 = pessoa ("marcus", 19, "estudante") 
+p3 = pessoa ("pedro", 51, "diretor") 
+p4 = pessoa ("kheif", 39, "professor") 
+
+print (p3)
+#print (p4.nome)
+#print (p4.idade)            
+#print (p4.cargo)

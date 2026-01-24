@@ -1,0 +1,11 @@
+class animal:
+    def __int__(self, nome, idade, peso, raca, especie):
+        self.nome = nome
+        self.idade = idade
+        self.peso = peso
+        self.raca = raca 
+        self.especie = especie 
+
+    def __str__(self):
+        return "SOM"
+    
